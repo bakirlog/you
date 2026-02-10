@@ -1,0 +1,55 @@
+* {
+    margin: auto;
+    padding: 10px 0;
+    text-decoration: none;
+    box-sizing: border-box;
+
+}
+.icho {
+    background-color: rgb(128, 127, 129);
+    color: white;
+}
+.ouyd {
+    background-color: rgb(58, 58, 58);
+    width: 400px;
+    border-radius: 30px;
+    padding: 0px 0;
+}
+.kof {
+    background: linear-gradient(54deg,rgb(51, 51, 51) 41%, rgb(151, 151, 151) 100%);
+    padding: 50px 0;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.kotpat {
+    width: 350px;
+    
+}
+.tot {
+    border-top: 2px solid grey;
+    width: 350px;
+}
+.yoooge {
+    text-align: center;
+
+}
+.non {
+    background: linear-gradient(54deg,rgb(59, 59, 59) 0%, rgb(177, 177, 177) 100%);
+    border: none;
+    font-size: 18px;
+    color: white;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border-radius: 30px;
+    width: 300px;
+}
+.log {
+  
+    color: rgba(245, 245, 245, 0.425);
+    border-bottom-left-radius:30px ;
+    border-bottom-right-radius:30px ;
+    text-align: center;
+}
+.yok {
+    color: rgb(88, 88, 88);
+}
